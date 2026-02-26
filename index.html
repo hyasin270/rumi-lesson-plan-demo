@@ -1,0 +1,1765 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Week 1 - Photosynthesis | Grade 4</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Raleway:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Noto+Sans+Arabic:wght@400;600;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      /* Section Colors */
+      --oral: #7c3aed;
+      --oral-bg: #f3e8ff;
+      --oral-bg-soft: #faf5ff;
+      --oral-border: #c4b5fd;
+
+      --science: #059669;
+      --science-bg: #d1fae5;
+      --science-bg-soft: #ecfdf5;
+      --science-border: #6ee7b7;
+
+      --reading: #2563eb;
+      --reading-bg: #dbeafe;
+      --reading-bg-soft: #eff6ff;
+      --reading-border: #93c5fd;
+
+      --writing: #ea580c;
+      --writing-bg: #ffedd5;
+      --writing-bg-soft: #fff7ed;
+      --writing-border: #fdba74;
+
+      /* Semantic Colors */
+      --attention: #fbbf24;
+      --attention-bg: #fef3c7;
+      --attention-border: #fde68a;
+
+      --circulate: #ef4444;
+      --circulate-bg: #fef2f2;
+
+      --success: #059669;
+      --success-bg: #d1fae5;
+
+      --neutral-bg: #f3f4f6;
+      --neutral-border: #e5e7eb;
+
+      /* Text Colors */
+      --text-primary: #1f2937;
+      --text-secondary: #6b7280;
+      --text-muted: #9ca3af;
+
+      /* Header */
+      --header-bg: #374151;
+      --header-text: #ffffff;
+
+      /* Prep Box */
+      --prep-brown: #92400e;
+      --prep-bg: #fffbeb;
+
+      /* Board */
+      --board-bg: #1e293b;
+      --board-border: #475569;
+      --chalk: #f8fafc;
+
+      /* Circulate */
+      --circulate-text: #991b1b;
+    }
+
+    body {
+      font-family: 'Nunito', 'Noto Sans Arabic', 'Noto Nastaliq Urdu', sans-serif;
+      font-size: 10pt;
+      line-height: 1.5;
+      color: var(--text-primary);
+      background: white;
+      font-feature-settings: "tnum" 1;
+    }
+
+    @page { size: A4; margin: 0; }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      padding: 0;
+      page-break-after: always;
+      position: relative;
+      background: white;
+      overflow: hidden;
+    }
+
+    .page-content {
+      padding: 12px 18px 16px 18px;
+      height: calc(297mm - 48px - 24px);
+      overflow: hidden;
+    }
+
+    /* ==================== */
+    /* HEADER BAR           */
+    /* ==================== */
+    .header-bar {
+      background: var(--header-bg);
+      color: var(--header-text);
+      padding: 12px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 48px;
+    }
+
+    .header-title {
+      font-size: 18pt;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+
+    .day-indicators {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .day-circle {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #4b5563;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 10pt;
+      font-weight: 600;
+    }
+
+    .day-circle.current {
+      background: var(--attention);
+      color: var(--header-bg);
+      width: 24px;
+      height: 24px;
+      font-weight: 700;
+      font-size: 11pt;
+      box-shadow: 0 0 0 2px rgba(251, 191, 36, 0.4);
+    }
+
+    /* Footer styles moved to bottom of file with watermark */
+
+    /* ==================== */
+    /* PAGE TITLE           */
+    /* ==================== */
+    .page-title {
+      font-size: 15pt;
+      font-weight: 700;
+      color: var(--header-bg);
+      margin-bottom: 10px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--neutral-border);
+    }
+
+    /* ==================== */
+    /* THEME INFO           */
+    /* ==================== */
+    .theme-info {
+      font-size: 10pt;
+      margin-bottom: 12px;
+    }
+    .theme-info td {
+      padding: 3px 0;
+    }
+    .theme-info td:first-child {
+      width: 85px;
+      font-weight: 700;
+      color: var(--text-secondary);
+    }
+
+    /* ==================== */
+    /* SMARTCOACH BOX       */
+    /* ==================== */
+    .smartcoach {
+      background: var(--neutral-bg);
+      border-radius: 6px;
+      padding: 8px 12px;
+      margin-bottom: 12px;
+      font-size: 9pt;
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+    .smartcoach strong {
+      color: var(--header-bg);
+      font-size: 10pt;
+    }
+
+    /* ==================== */
+    /* OVERVIEW GRID        */
+    /* ==================== */
+    .overview-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .overview-box {
+      border-radius: 8px;
+      font-size: 9pt;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+      overflow: hidden;
+    }
+
+    .overview-box.oral { background: var(--oral-bg); }
+    .overview-box.science { background: var(--science-bg); }
+    .overview-box.reading { background: var(--reading-bg); }
+    .overview-box.writing { background: var(--writing-bg); }
+
+    .overview-header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 12px;
+      color: white;
+    }
+    .overview-header.oral { background: var(--oral); }
+    .overview-header.science { background: var(--science); }
+    .overview-header.reading { background: var(--reading); }
+    .overview-header.writing { background: var(--writing); }
+
+    .overview-icon {
+      font-size: 14pt;
+      color: white;
+    }
+
+    .overview-title { font-size: 12pt; font-weight: 700; color: white; }
+
+    .overview-content { font-size: 9pt; line-height: 1.5; padding: 12px 14px; }
+    .overview-content ul { margin: 6px 0 0 16px; padding: 0; }
+    .overview-content li { margin: 4px 0; }
+
+    /* ==================== */
+    /* QR BOX               */
+    /* ==================== */
+    .qr-box {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: white;
+      padding: 6px 10px;
+      border-radius: 6px;
+      margin: 8px 0;
+      font-size: 8pt;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+    }
+    .qr-placeholder {
+      width: 40px;
+      height: 40px;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 33 33'%3E%3Cpath fill='%231f2937' d='M0 0h7v7H0zm2 2v3h3V2zm8 0h1v1h-1zm2 0h2v1h-2v1h-1V1h-1V0h2zm4 0h1v2h-1zm2 1h1v1h-1zm2-1h1v1h-1zm1 0h7v7h-7zm2 2v3h3V2zM1 8h1v1H1zm2 0h1v1H3zm3 0h1v1H6zm2 0h2v1H8zm3 0h1v2h-1v1h-1V9h1zm2 1h1v1h-1zm7 0h1v1h-1zm2-1h1v1h-1zm3 0h1v1h-1zM0 10h1v1H0zm2 0h2v1h1v1H4v-1H2zm9 0h1v1h-1zm2 0h1v1h-1zm10 0h1v1h-1zm2 0h1v1h-1zM2 12h1v1H2zm2 0h1v1H4zm2 0h1v1H6zm2 1h1v1H8zm2-1h1v1h-1zm2 0h1v2h-1zm2 0h2v1h-2zm3 0h1v1h-1zm2 0h1v1h-1zm5 0h1v1h-1zM0 14h1v1H0zm3 0h1v1H3zm2 0h1v1H5zm2 0h2v1H7zm5 0h1v1h-1zm2 0h1v1h-1zm2 0h1v1h-1zm2 0h1v1h-1zm2 0h1v1h-1zm4 0h1v1h-1zM1 15h1v1H1zm4 0h2v1H5zm8 0h1v1h-1zm3 0h2v1h-2zm4 0h1v1h-1zm4 0h1v1h-1zm2 0h1v1h-1zM0 16h3v1H0zm5 0h1v1H5zm2 0h1v1H7zm4 0h1v1h-1zm3 0h1v1h-1zm2 0h1v1h-1zm3 0h1v1h-1zm2 0h1v2h-1v1h-1v-2h1zm3 0h1v1h-1zM1 17h2v1H1zm4 0h1v1H5zm4 0h1v1H9zm4 0h1v1h-1zm6 0h2v1h-2zm5 0h1v1h-1zM0 18h1v1H0zm2 0h1v1H2zm3 0h2v1H5zm3 0h1v2H8v1H7v-2h1zm2 0h2v1h-2zm5 0h1v1h-1zm2 0h1v1h-1zm4 0h2v1h-2zm3 0h1v1h-1zM1 19h1v1H1zm4 0h1v1H5zm3 0h1v1H8zm4 0h2v1h-2zm3 0h1v1h-1zm7 0h1v2h-1zm3 0h1v2h-1zM0 20h1v1H0zm2 0h1v1H2zm2 0h2v1H4zm4 0h1v1H8zm2 0h2v1h-2zm3 0h3v1h-3zm5 0h1v1h-1zm2 0h1v1h-1zm4 0h1v1h-1zM3 21h1v1H3zm2 0h1v1H5zm4 0h3v1H9zm4 0h1v1h-1zm3 0h1v1h-1zm3 0h1v1h-1zM1 22h1v1H1zm4 0h1v1H5zm2 0h2v1H7zm7 0h1v1h-1zm3 0h3v1h-3zm4 0h1v1h-1zm2 0h1v1h-1zM3 23h1v1H3zm2 0h1v1H5zm2 0h1v1H7zm4 0h2v1h-2zm3 0h1v1h-1zm2 0h1v1h-1zm4 0h1v1h-1zm2 0h1v1h-1zM0 24h1v2H0zm2 0h1v1H2zm2 0h2v1H4zm3 0h1v1H7zm4 0h1v1h-1zm6 0h1v1h-1zm5 0h1v1h-1zm3 0h1v1h-1zM8 25h2v1H8v1H7v-1h1zm3 0h1v1h-1zm4 0h2v1h-2zm3 0h1v1h-1zm6 0h1v1h-1zm2 0h1v1h-1zM0 26h7v7H0zm2 2v3h3v-3zm6-2h1v2H8zm3 0h1v1h-1zm2 0h1v1h-1zm2 0h1v1h-1zm2 0h1v1h-1zm3 0h1v1h-1zm2 0h1v1h-1zm3 0h1v1h-1zM9 27h1v1H9zm3 0h1v2h-1zm2 0h2v1h-2zm3 0h1v1h-1zm5 0h1v1h-1zm2 0h2v1h-2zM8 28h1v1H8zm4 0h1v1h-1zm7 0h1v2h-1zm2 0h2v1h-2zm4 0h1v1h-1zm2 0h1v1h-1zM9 29h1v1H9zm2 0h1v1h-1zm3 0h1v1h-1zm10 0h1v2h-1zm2 0h1v1h-1zM8 30h2v1H8zm3 0h1v1h-1zm2 0h1v1h-1zm2 0h2v1h-2zm7 0h1v1h-1zm4 0h1v1h-1zM9 31h1v1H9zm2 0h1v1h-1zm3 0h1v1h-1zm2 0h3v1h-3zm4 0h1v2h-1zm4 0h2v1h-2zm3 0h1v1h-1zM8 32h1v1H8zm2 0h1v1h-1zm2 0h3v1h-3zm6 0h1v1h-1zm3 0h1v1h-1zm4 0h1v1h-1z'/%3E%3C/svg%3E");
+      background-size: contain;
+      background-repeat: no-repeat;
+      border: 1px solid var(--neutral-border);
+      border-radius: 4px;
+    }
+
+    /* ==================== */
+    /* TO PREPARE BOX       */
+    /* ==================== */
+    .to-prepare {
+      padding: 8px 10px;
+      margin: 8px 12px 10px 12px;
+      border-radius: 6px;
+      font-size: 8.5pt;
+    }
+    .to-prepare.oral { background: var(--oral-bg-soft); }
+    .to-prepare.science { background: var(--science-bg-soft); }
+    .to-prepare.reading { background: var(--reading-bg-soft); }
+    .to-prepare.writing { background: var(--writing-bg-soft); }
+
+    .to-prepare-title {
+      font-weight: 800;
+      margin-bottom: 6px;
+      font-size: 9pt;
+    }
+    .to-prepare.oral .to-prepare-title { color: var(--oral); }
+    .to-prepare.science .to-prepare-title { color: var(--science); }
+    .to-prepare.reading .to-prepare-title { color: var(--reading); }
+    .to-prepare.writing .to-prepare-title { color: var(--writing); }
+
+    .to-prepare ul { margin: 0 0 0 12px; padding: 0; }
+    .to-prepare li { margin: 4px 0; }
+
+    /* ==================== */
+    /* THINGS TO COVER      */
+    /* ==================== */
+    .things-cover {
+      background: #f9fafb;
+      border: 1px solid var(--neutral-border);
+      border-radius: 6px;
+      padding: 12px 14px;
+      margin-bottom: 14px;
+    }
+    .things-cover-title {
+      font-size: 10pt;
+      font-weight: 700;
+      color: var(--text-secondary);
+      margin-bottom: 10px;
+    }
+    .cover-pills { display: flex; flex-wrap: wrap; gap: 14px; }
+    .cover-group { display: flex; flex-direction: column; gap: 4px; }
+    .cover-label {
+      font-size: 7pt;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+    .cover-pill {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 10px;
+      font-size: 8.5pt;
+      font-weight: 700;
+      color: white;
+    }
+    .cover-pill.oral { background: var(--oral); }
+    .cover-pill.science { background: var(--science); }
+    .cover-pill.reading { background: var(--reading); }
+    .cover-pill.writing { background: var(--writing); }
+
+    /* ==================== */
+    /* TWO COLUMN LAYOUT    */
+    /* ==================== */
+    .two-col { display: flex; gap: 16px; }
+    .col { flex: 1; min-width: 0; }
+
+    /* ==================== */
+    /* SECTION HEADER       */
+    /* ==================== */
+    .section { margin-bottom: 14px; }
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 12px;
+      margin-bottom: 10px;
+      border-radius: 6px;
+      color: white;
+    }
+    .section-header.oral { background: var(--oral); }
+    .section-header.science { background: var(--science); }
+    .section-header.reading { background: var(--reading); }
+    .section-header.writing { background: var(--writing); }
+
+    .section-icon {
+      font-size: 14pt;
+    }
+
+    .section-num {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12pt;
+      font-weight: 700;
+      background: rgba(255,255,255,0.25);
+      color: white;
+    }
+
+    .section-title { font-size: 13pt; font-weight: 700; flex: 1; color: white; }
+
+    /* TIME BADGE - On colored header */
+    .time-badge {
+      padding: 3px 10px;
+      border-radius: 12px;
+      font-size: 8pt;
+      font-weight: 600;
+      color: white;
+      background: rgba(255,255,255,0.25);
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .time-badge::before {
+      content: "\23F1";
+      font-size: 9pt;
+    }
+
+    /* ==================== */
+    /* SUBSECTION           */
+    /* ==================== */
+    .subsection { margin-bottom: 12px; padding-left: 8px; }
+    .sub-header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .sub-num {
+      font-size: 10pt;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 4px;
+      color: white;
+    }
+    .sub-num.oral { background: var(--oral); }
+    .sub-num.science { background: var(--science); }
+    .sub-num.reading { background: var(--reading); }
+    .sub-num.writing { background: var(--writing); }
+    .sub-title { font-size: 11pt; font-weight: 700; color: var(--text-primary); }
+    .sub-time {
+      font-size: 7pt;
+      color: var(--text-muted);
+      margin-left: auto;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 2px;
+    }
+    .sub-time::before { content: "\23F1 "; font-size: 8pt; }
+
+    /* ==================== */
+    /* CONTENT              */
+    /* ==================== */
+    .content { font-size: 10pt; margin-bottom: 10px; line-height: 1.5; }
+
+    /* ==================== */
+    /* TEACHER DIALOGUE BOX */
+    /* Speech bubble style  */
+    /* ==================== */
+    .script {
+      background: white;
+      border-radius: 6px;
+      padding: 10px 14px;
+      margin: 10px 0 10px 12px;
+      font-family: 'Raleway', 'Nunito', sans-serif;
+      font-style: italic;
+      font-weight: 500;
+      font-size: 10pt;
+      line-height: 1.5;
+      color: var(--text-primary);
+      position: relative;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+      border: 1px solid #e5e7eb;
+    }
+    /* Speech bubble tail - triangle pointing left */
+    .script::before {
+      content: '';
+      position: absolute;
+      left: -8px;
+      top: 10px;
+      width: 0;
+      height: 0;
+      border-top: 6px solid transparent;
+      border-bottom: 6px solid transparent;
+      border-right: 8px solid #e5e7eb;
+    }
+    .script::after {
+      content: '';
+      position: absolute;
+      left: -6px;
+      top: 11px;
+      width: 0;
+      height: 0;
+      border-top: 5px solid transparent;
+      border-bottom: 5px solid transparent;
+      border-right: 7px solid white;
+    }
+    .script-icon {
+      display: none;
+    }
+
+    /* ==================== */
+    /* BOARD/CHALKBOARD BOX */
+    /* ==================== */
+    .board-box {
+      background: var(--board-bg);
+      border: 2px solid var(--board-border);
+      border-radius: 6px;
+      padding: 12px 16px;
+      margin: 10px 0;
+      box-shadow: inset 0 2px 4px rgba(0,0,0,0.3);
+    }
+    .board-header {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 8px;
+    }
+    .board-icon {
+      font-size: 12pt;
+    }
+    .board-title {
+      font-size: 9pt;
+      font-weight: 700;
+      color: var(--chalk);
+    }
+    .board-content {
+      color: var(--chalk);
+      font-family: 'Nunito', sans-serif;
+      font-size: 11pt;
+      line-height: 1.5;
+    }
+    .board-content strong {
+      text-decoration: underline;
+    }
+
+    /* ==================== */
+    /* VOCAB BOX            */
+    /* ==================== */
+    .vocab-box {
+      background: white;
+      border: 1px solid var(--neutral-border);
+      border-radius: 6px;
+      padding: 10px 12px;
+      margin: 10px 0;
+    }
+    .vocab-header {
+      font-size: 9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--text-secondary);
+      padding-bottom: 6px;
+      margin-bottom: 8px;
+      border-bottom: 1px solid var(--neutral-border);
+    }
+    .vocab-word { font-weight: 700; color: var(--text-primary); font-size: 10pt; }
+    .vocab-type { font-size: 9pt; font-style: italic; color: var(--text-muted); margin-left: 6px; }
+    .vocab-def { font-size: 9.5pt; color: #4b5563; margin-top: 4px; line-height: 1.45; }
+    .vocab-item { margin-bottom: 10px; }
+
+    /* ==================== */
+    /* PARTNER TALK         */
+    /* ==================== */
+    .partner-talk {
+      background: linear-gradient(135deg, #fef3c7 0%, #fef9c3 100%);
+      border: 2px solid var(--attention);
+      border-radius: 6px;
+      padding: 10px 12px;
+      margin: 12px 0;
+    }
+    .partner-talk-header {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 800;
+      color: var(--prep-brown);
+      margin-bottom: 8px;
+      font-size: 10pt;
+    }
+    .partner-prompt { margin: 5px 0; padding-left: 28px; position: relative; font-size: 10pt; }
+    .partner-prompt.a::before { content: "A:"; position: absolute; left: 0; font-weight: 800; color: var(--oral); }
+    .partner-prompt.b::before { content: "B:"; position: absolute; left: 0; font-weight: 800; color: var(--science); }
+
+    /* ==================== */
+    /* CIRCULATE - FOOTSTEPS */
+    /* ==================== */
+    .circulate {
+      background: var(--circulate-bg);
+      border-radius: 4px;
+      padding: 8px 10px;
+      margin: 10px 0;
+      font-size: 9pt;
+      color: var(--circulate-text);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .circulate-icon {
+      font-size: 12pt;
+    }
+
+    /* ==================== */
+    /* EXAMPLE BOX          */
+    /* ==================== */
+    .example-box {
+      background: #eff6ff;
+      border-left: 3px solid var(--reading);
+      padding: 10px 12px;
+      margin: 10px 0;
+      border-radius: 0 6px 6px 0;
+    }
+    .example-header { font-size: 10pt; font-weight: 800; color: var(--reading); margin-bottom: 6px; }
+
+    /* ==================== */
+    /* WORDS BOX            */
+    /* ==================== */
+    .words-box {
+      background: #f0fdf4;
+      border: 1px dashed var(--science);
+      border-radius: 6px;
+      padding: 10px 12px;
+      margin: 10px 0;
+    }
+    .words-header { font-size: 9pt; font-weight: 700; color: var(--science); margin-bottom: 6px; }
+    .word-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    .word-chip {
+      background: white;
+      border: 1px solid var(--science-border);
+      padding: 4px 8px;
+      border-radius: 8px;
+      font-size: 9pt;
+      font-weight: 600;
+    }
+
+    /* ==================== */
+    /* KEY WORDS            */
+    /* ==================== */
+    .key-words {
+      background: white;
+      border: 2px solid var(--reading);
+      border-radius: 6px;
+      padding: 10px 12px;
+      margin: 12px 0;
+      text-align: center;
+    }
+    .key-words-header { font-size: 9pt; font-weight: 800; color: var(--reading); margin-bottom: 8px; }
+    .key-words-list { display: flex; justify-content: center; gap: 16px; }
+    .key-word { font-size: 14pt; font-weight: 800; }
+
+    /* ==================== */
+    /* STORY BOX            */
+    /* ==================== */
+    .story-box {
+      background: #fafafa;
+      border: 1px solid var(--neutral-border);
+      border-radius: 6px;
+      padding: 12px 14px;
+      margin: 12px 0;
+    }
+    .story-title { font-size: 12pt; font-weight: 800; color: var(--reading); margin-bottom: 10px; text-align: center; }
+    .story-text { font-size: 10pt; line-height: 1.7; }
+
+    /* ==================== */
+    /* QUESTION BOX         */
+    /* ==================== */
+    .question-box {
+      background: white;
+      border: 1px solid var(--neutral-border);
+      border-radius: 6px;
+      padding: 10px 12px;
+      margin: 10px 0;
+    }
+    .question-header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 800;
+      margin-bottom: 6px;
+      font-size: 10pt;
+    }
+    .question-num {
+      background: var(--reading);
+      color: white;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 10pt;
+      font-weight: 700;
+    }
+    .question-text { font-style: italic; margin-bottom: 8px; font-size: 10pt; }
+    .answer-box {
+      background: #f0fdf4;
+      border-radius: 4px;
+      padding: 6px 10px;
+      font-size: 10pt;
+    }
+    .answer-label { font-weight: 700; color: var(--science); }
+
+    /* ==================== */
+    /* MODEL EXAMPLE        */
+    /* ==================== */
+    .model-box {
+      background: #f8fafc;
+      border: 1px solid var(--neutral-border);
+      border-radius: 6px;
+      padding: 12px 14px;
+      margin: 12px 0;
+    }
+    .model-header { font-size: 9pt; font-weight: 800; color: var(--text-secondary); margin-bottom: 8px; }
+    .model-visual { text-align: center; margin-bottom: 10px; }
+    .model-options { display: flex; gap: 12px; justify-content: center; }
+    .model-opt {
+      font-size: 11pt;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 4px;
+    }
+    .model-opt.wrong { color: #dc2626; text-decoration: line-through; background: var(--circulate-bg); }
+    .model-opt.correct { color: var(--science); background: var(--science-bg); border: 2px solid var(--science); }
+
+    /* ==================== */
+    /* LESSON RECAP         */
+    /* ==================== */
+    .recap {
+      border-radius: 6px;
+      overflow: hidden;
+      margin-top: 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+    .recap-dark-header {
+      background: var(--header-bg);
+      color: white;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .recap-dark-header-icon {
+      font-size: 14pt;
+    }
+    .recap-dark-header-text {
+      font-size: 12pt;
+      font-weight: 800;
+    }
+    .recap-dark-header .time-badge {
+      margin-left: auto;
+      background: rgba(255,255,255,0.2);
+      font-size: 9pt;
+      padding: 4px 10px;
+    }
+    .recap-body {
+      background: linear-gradient(135deg, #f3f4f6 0%, #e5e7eb 100%);
+      padding: 12px 14px;
+    }
+    .recap-subtitle { font-size: 9pt; color: var(--text-secondary); margin-bottom: 10px; font-style: italic; }
+    .recap-grid { display: grid; grid-template-columns: 70px 1fr; gap: 8px; font-size: 10pt; align-items: start; }
+    .recap-label {
+      font-weight: 700;
+      padding: 4px 8px;
+      border-radius: 4px;
+      text-align: center;
+      color: white;
+      font-size: 8pt;
+    }
+    .recap-label.oral { background: var(--oral); }
+    .recap-label.science { background: var(--science); }
+    .recap-label.reading { background: var(--reading); }
+    .recap-label.writing { background: var(--writing); }
+    .recap-q { padding: 4px 0; }
+
+    /* ==================== */
+    /* END OF LESSON        */
+    /* ==================== */
+    .end-lesson {
+      text-align: center;
+      padding: 10px;
+      margin-top: 10px;
+      border-top: 2px solid var(--neutral-border);
+      color: var(--success);
+      font-weight: 700;
+      font-size: 10pt;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    /* ==================== */
+    /* TEACHER NOTES        */
+    /* ==================== */
+    .teacher-notes {
+      background: #f9fafb;
+      border: 1px dashed #d1d5db;
+      border-radius: 6px;
+      padding: 10px 12px;
+      margin-top: 10px;
+      font-size: 9pt;
+    }
+    .teacher-notes h4 { font-size: 10pt; color: var(--header-bg); margin-bottom: 6px; }
+    .teacher-notes ul { margin: 4px 0 8px 16px; padding: 0; }
+    .teacher-notes li { margin: 3px 0; }
+
+    /* ==================== */
+    /* EXTENSION            */
+    /* ==================== */
+    .extension {
+      background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
+      border: 1px solid var(--science-border);
+      border-radius: 6px;
+      padding: 10px 12px;
+      margin-top: 10px;
+      font-size: 9pt;
+    }
+    .extension h4 { font-size: 10pt; color: var(--science); margin-bottom: 5px; }
+
+    /* ==================== */
+    /* EQUATION BOX         */
+    /* ==================== */
+    .equation-box {
+      background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+      border: 2px solid var(--science);
+      border-radius: 6px;
+      padding: 12px 16px;
+      margin: 12px 0;
+      text-align: center;
+    }
+    .equation-title { font-size: 10pt; font-weight: 700; margin-bottom: 6px; }
+    .equation-main { font-size: 13pt; font-weight: 800; color: var(--science); }
+    .equation-icons { font-size: 12pt; margin-top: 8px; }
+
+    /* ==================== */
+    /* FOOTNOTE             */
+    /* ==================== */
+    .footnote {
+      font-size: 7pt;
+      font-style: italic;
+      color: var(--text-secondary);
+      margin-top: 8px;
+      padding-top: 6px;
+      border-top: 1px solid var(--neutral-border);
+    }
+    .footnote sup { font-size: 6pt; }
+
+    /* ==================== */
+    /* OVERVIEW PAGE - DARK */
+    /* ==================== */
+    .page.overview {
+      background: var(--header-bg);
+    }
+
+    .page.overview .page-content {
+      background: transparent;
+    }
+
+    .page.overview .page-title {
+      color: white;
+      border-bottom-color: rgba(255,255,255,0.2);
+    }
+
+    .page.overview .theme-info td {
+      color: rgba(255,255,255,0.9);
+    }
+    .page.overview .theme-info td:first-child {
+      color: rgba(255,255,255,0.7);
+    }
+
+    .page.overview .smartcoach {
+      background: white;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .page.overview .overview-box {
+      background: white !important;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.25);
+    }
+
+    .page.overview .overview-box .overview-content {
+      background: white;
+    }
+
+    .page.overview .to-prepare.oral { background: var(--oral-bg); }
+    .page.overview .to-prepare.science { background: var(--science-bg); }
+    .page.overview .to-prepare.reading { background: var(--reading-bg); }
+    .page.overview .to-prepare.writing { background: var(--writing-bg); }
+
+    .page.overview .qr-box {
+      background: #f9fafb;
+    }
+
+    .page.overview .page-footer {
+      background: transparent;
+      border-top: 1px solid rgba(255,255,255,0.15);
+      color: rgba(255,255,255,0.7);
+    }
+    .page.overview .page-num {
+      color: white;
+    }
+
+    /* ==================== */
+    /* FOOTER WITH WATERMARK */
+    /* ==================== */
+    .page-footer {
+      position: absolute;
+      bottom: 8px;
+      left: 18px;
+      right: 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 8pt;
+      color: var(--text-secondary);
+      background: white;
+      padding-top: 6px;
+      border-top: 1px solid var(--neutral-border);
+    }
+
+    .footer-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .footer-center {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .footer-right {
+      text-align: right;
+    }
+
+    .page-num {
+      font-weight: 800;
+      font-size: 12pt;
+      color: var(--header-bg);
+    }
+
+    .rumi-logo {
+      height: 14px;
+      width: auto;
+    }
+
+    .watermark-text {
+      font-size: 7pt;
+      color: rgba(107, 114, 128, 0.5);
+      font-weight: 500;
+    }
+
+    .page.overview .watermark-text {
+      color: rgba(255,255,255,0.5);
+    }
+
+    /* ==================== */
+    /* RTL SUPPORT          */
+    /* ==================== */
+    [dir="rtl"] {
+      direction: rtl;
+      text-align: right;
+    }
+
+    [dir="rtl"] body {
+      font-family: 'Noto Sans Arabic', 'Noto Nastaliq Urdu', 'Nunito', sans-serif;
+      line-height: 1.6;
+    }
+
+    [lang="ur"] body {
+      line-height: 1.8;
+    }
+
+    [dir="rtl"] .header-bar,
+    [dir="rtl"] .section-header,
+    [dir="rtl"] .sub-header,
+    [dir="rtl"] .overview-header,
+    [dir="rtl"] .partner-talk-header,
+    [dir="rtl"] .question-header,
+    [dir="rtl"] .qr-box,
+    [dir="rtl"] .smartcoach,
+    [dir="rtl"] .time-badge,
+    [dir="rtl"] .circulate,
+    [dir="rtl"] .board-header {
+      flex-direction: row-reverse;
+    }
+
+    [dir="rtl"] .two-col,
+    [dir="rtl"] .day-indicators,
+    [dir="rtl"] .page-footer,
+    [dir="rtl"] .cover-pills,
+    [dir="rtl"] .word-chips,
+    [dir="rtl"] .key-words-list,
+    [dir="rtl"] .model-options {
+      flex-direction: row-reverse;
+    }
+
+    [dir="rtl"] .to-prepare,
+    [dir="rtl"] .example-box {
+      border-left: none;
+      border-right: 3px solid var(--attention);
+      border-radius: 6px 0 0 6px;
+    }
+
+    [dir="rtl"] .example-box {
+      border-right-color: var(--reading);
+      border-radius: 6px 0 0 6px;
+    }
+
+    /* Script has no border in RTL either */
+
+    [dir="rtl"] .overview-content ul,
+    [dir="rtl"] .to-prepare ul,
+    [dir="rtl"] .teacher-notes ul {
+      margin-left: 0;
+      margin-right: 14px;
+    }
+
+    [dir="rtl"] .subsection {
+      padding-left: 0;
+      padding-right: 8px;
+    }
+
+    [dir="rtl"] .partner-prompt {
+      padding-left: 0;
+      padding-right: 28px;
+    }
+    [dir="rtl"] .partner-prompt.a::before,
+    [dir="rtl"] .partner-prompt.b::before {
+      left: auto;
+      right: 0;
+    }
+
+    [dir="rtl"] .sub-time {
+      margin-left: 0;
+      margin-right: auto;
+    }
+
+  </style>
+</head>
+<body>
+
+<!-- PAGE 1: WEEK OVERVIEW -->
+<div class="page overview">
+  <div class="header-bar">
+    <div class="header-title">Week 1</div>
+    <div class="day-indicators">
+      <div class="day-circle current">1</div>
+      <div class="day-circle">2</div>
+      <div class="day-circle">3</div>
+      <div class="day-circle">4</div>
+      <div class="day-circle">5</div>
+      <div class="day-circle">6</div>
+      <div class="day-circle">7</div>
+      <div class="day-circle">8</div>
+    </div>
+  </div>
+
+  <div class="page-content">
+    <div class="page-title">A look at the week ahead...</div>
+
+    <table class="theme-info">
+      <tr><td>Theme</td><td>Plants & Life Science</td></tr>
+      <tr><td>Sub-Theme</td><td>Photosynthesis</td></tr>
+    </table>
+
+    <div class="smartcoach">
+      <strong>AI Coach</strong>
+      <span>Use Rumi Classroom Coaching Feature during the class to get feedback on your teaching.</span>
+    </div>
+
+    <div class="overview-grid">
+      <!-- Oral Language -->
+      <div class="overview-box oral">
+        <div class="overview-header oral">
+          <div class="overview-icon">&#x1F5E3;</div>
+          <div class="overview-title">Oral Language</div>
+        </div>
+        <div class="overview-content">
+          <strong>The Photosynthesis Song</strong><br>
+          <em style="color: var(--text-secondary); font-size: 8pt;">To the tune of 'Twinkle Twinkle'</em>
+
+          <div class="qr-box">
+            <div class="qr-placeholder"></div>
+            <span>Scan to listen to the song</span>
+          </div>
+
+          <div style="margin-top: 6px;">
+            <strong style="font-size: 8pt;">New Vocabulary</strong><br>
+            <span style="font-size: 8pt;">photosynthesis, chlorophyll, carbon dioxide, oxygen, glucose, sunlight, leaf, stem, roots, nutrients</span>
+          </div>
+
+          <div style="margin-top: 6px;">
+            <strong style="font-size: 8pt;">Language Structures</strong>
+            <ul>
+              <li>What plants need to make food</li>
+              <li>How photosynthesis helps living things</li>
+            </ul>
+          </div>
+        </div>
+        <div class="to-prepare oral">
+          <div class="to-prepare-title">To Prepare...</div>
+          <ul>
+            <li>Familiarise yourself with the song and practise singing it.</li>
+            <li>Prepare examples to guide class conversations.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Science Investigation -->
+      <div class="overview-box science">
+        <div class="overview-header science">
+          <div class="overview-icon">&#x1F52C;</div>
+          <div class="overview-title">Science Investigation</div>
+        </div>
+        <div class="overview-content">
+          <strong>Key Concepts</strong>
+          <div style="display: flex; gap: 8px; margin: 6px 0;">
+            <span style="background: white; padding: 4px 10px; border-radius: 10px; font-size: 11pt;">&#x1F331;</span>
+            <span style="background: white; padding: 4px 10px; border-radius: 10px; font-size: 11pt;">&#x2600;</span>
+            <span style="background: white; padding: 4px 10px; border-radius: 10px; font-size: 11pt;">&#x1F4A7;</span>
+            <span style="background: white; padding: 4px 10px; border-radius: 10px; font-size: 11pt;">&#x1F32C;</span>
+          </div>
+
+          <div class="qr-box">
+            <div class="qr-placeholder"></div>
+            <span>Scan to watch the experiment video</span>
+          </div>
+
+          <em style="font-size: 8pt; color: #4b5563;">Learn how leaves use sunlight, water, and carbon dioxide to make glucose and release oxygen.</em>
+        </div>
+        <div class="to-prepare science">
+          <div class="to-prepare-title">To Prepare...</div>
+          <ul>
+            <li>Watch the experiment video before class.</li>
+            <li>Gather materials: leaves, clear cups, water.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Reading -->
+      <div class="overview-box reading">
+        <div class="overview-header reading">
+          <div class="overview-icon">&#x1F4D6;</div>
+          <div class="overview-title">Reading</div>
+        </div>
+        <div class="overview-content">
+          <strong style="font-size: 8pt;">Key Vocabulary</strong>
+          <div style="display: flex; gap: 6px; flex-wrap: wrap; margin: 6px 0;">
+            <span style="background: white; padding: 3px 10px; border-radius: 8px; font-weight: 700;">absorb</span>
+            <span style="background: white; padding: 3px 10px; border-radius: 8px; font-weight: 700;">release</span>
+            <span style="background: white; padding: 3px 10px; border-radius: 8px; font-weight: 700;">energy</span>
+            <span style="background: white; padding: 3px 10px; border-radius: 8px; font-weight: 700;">process</span>
+          </div>
+
+          <strong style="font-size: 8pt;">Scientific Texts</strong>
+          <ul>
+            <li>The Amazing Leaf Factory</li>
+            <li>How Plants Feed the World</li>
+          </ul>
+        </div>
+        <div class="to-prepare reading">
+          <div class="to-prepare-title">To Prepare...</div>
+          <ul>
+            <li>Review key vocabulary to check you're confident with scientific terms.</li>
+            <li>Read the texts and questions so you're ready to guide learners.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Writing -->
+      <div class="overview-box writing">
+        <div class="overview-header writing">
+          <div class="overview-icon">&#x270F;</div>
+          <div class="overview-title">Writing</div>
+        </div>
+        <div class="overview-content">
+          <strong>Scientific Diagrams</strong><br>
+          <span style="font-size: 8pt; color: #4b5563;">
+            Learners will practise labeling a diagram on Day 1, and move on to writing scientific explanations. They will practise using cause and effect language.
+          </span>
+        </div>
+        <div class="to-prepare writing">
+          <div class="to-prepare-title">To Prepare...</div>
+          <ul>
+            <li>Review diagrams you'll need to draw on the board.</li>
+            <li>Look at independent activities so you know what is expected.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-footer">
+    <div class="footer-left">
+      <img src="file:///Users/haroonyasin/Documents/Projects/Rumi 23 Jan 2026/06_Logs & Misc/Marketing/rumi white on transparent.png" class="rumi-logo" alt="Rumi">
+      <span class="watermark-text">Generated via www.hellorumi.ai</span>
+    </div>
+    <div class="footer-center">
+      <span class="page-num">1</span>
+    </div>
+    <div class="footer-right">
+      <span>Week 1 Overview</span>
+    </div>
+  </div>
+</div>
+
+<!-- PAGE 2: DAY 1 - ORAL & SCIENCE -->
+<div class="page">
+  <div class="header-bar">
+    <div class="header-title">Week 1 | Day 1</div>
+    <div class="day-indicators">
+      <div class="day-circle current">1</div>
+      <div class="day-circle">2</div>
+      <div class="day-circle">3</div>
+      <div class="day-circle">4</div>
+      <div class="day-circle">5</div>
+      <div class="day-circle">6</div>
+      <div class="day-circle">7</div>
+      <div class="day-circle">8</div>
+    </div>
+  </div>
+
+  <div class="page-content">
+    <div class="things-cover">
+      <div class="things-cover-title">Things you'll cover today...</div>
+      <div class="cover-pills">
+        <div class="cover-group">
+          <div class="cover-label">New Vocab</div>
+          <div><span class="cover-pill oral">photosynthesis</span> <span class="cover-pill oral">chlorophyll</span></div>
+        </div>
+        <div class="cover-group">
+          <div class="cover-label">Key Concept</div>
+          <div><span class="cover-pill science">sunlight &#x2192; food</span></div>
+        </div>
+        <div class="cover-group">
+          <div class="cover-label">Key Vocabulary</div>
+          <div><span class="cover-pill reading">absorb</span> <span class="cover-pill reading">release</span></div>
+        </div>
+        <div class="cover-group">
+          <div class="cover-label">Writing Skill</div>
+          <div><span class="cover-pill writing">Diagram Labels</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="two-col">
+      <!-- Left Column: Oral Language -->
+      <div class="col">
+        <div class="section">
+          <div class="section-header oral">
+            <div class="section-num oral">1</div>
+            <div class="section-title oral">Oral Language</div>
+            <div class="time-badge oral">10 min</div>
+          </div>
+
+          <div class="content">For today's oral language session, we are going to learn and practise using new vocabulary linked to our theme, 'Photosynthesis'.</div>
+
+          <div class="subsection">
+            <div class="sub-header">
+              <span class="sub-title">Warm up with a Song</span>
+              <span class="sub-time">2 min</span>
+            </div>
+            <div class="script">
+              <span class="script-icon">&#x1F5E3;</span>
+              I will sing each line of the song, and you're going to sing each line back to me.
+            </div>
+
+            <div class="example-box">
+              <div class="example-header">The Photosynthesis Song</div>
+              <em style="font-size: 8pt; color: var(--text-secondary);">To the tune of 'Twinkle Twinkle'</em><br>
+              <span style="font-size: 9pt; line-height: 1.6;">
+                Plants need sunlight, water too,<br>
+                Carbon dioxide helps them through,<br>
+                In the leaves where chlorophyll stays,<br>
+                Making glucose every day,<br>
+                Oxygen comes out so clean,<br>
+                That's what photosynthesis means!
+              </span>
+            </div>
+          </div>
+
+          <div class="subsection">
+            <div class="sub-header">
+              <span class="sub-num oral">1.1</span>
+              <span class="sub-title">Teach New Vocabulary</span>
+              <span class="sub-time">4 min</span>
+            </div>
+            <div class="script">
+              <span class="script-icon">&#x1F5E3;</span>
+              Turn to page 42 of your workbook. Let's say today's new words and learn what they mean.
+            </div>
+
+            <div class="vocab-box">
+              <div class="vocab-header">New Vocabulary</div>
+              <div class="vocab-item">
+                <span class="vocab-word">photosynthesis</span><span class="vocab-type">Noun</span>
+                <div class="vocab-def">The process plants use to make their own food using sunlight, water, and carbon dioxide.</div>
+              </div>
+              <div class="vocab-item">
+                <span class="vocab-word">chlorophyll</span><span class="vocab-type">Noun</span>
+                <div class="vocab-def">The green substance in leaves that captures sunlight for photosynthesis.</div>
+              </div>
+              <div class="vocab-item">
+                <span class="vocab-word">glucose</span><span class="vocab-type">Noun</span>
+                <div class="vocab-def">A type of sugar that plants make during photosynthesis. It gives them energy to grow.</div>
+              </div>
+            </div>
+
+            <div class="script" style="font-size: 8.5pt; padding: 6px 10px;">
+              <span class="script-icon">&#x1F4AC;</span>
+              Talk in pairs - share sentences using the new words.
+            </div>
+            <div class="circulate">
+              <span class="circulate-icon">&#x1F463;</span>
+              Move around the classroom to check learners are using words correctly.
+            </div>
+          </div>
+
+          <div class="subsection">
+            <div class="sub-header">
+              <span class="sub-num oral">1.2</span>
+              <span class="sub-title">Teach New Language Structure</span>
+              <span class="sub-time">4 min</span>
+            </div>
+            <div class="content">We are now going to practise talking about what plants need for photosynthesis.</div>
+
+            <div class="partner-talk">
+              <div class="partner-talk-header">
+                <span>&#x1F465;</span> Partner Talk
+              </div>
+              <div class="partner-prompt a">"What do plants need for photosynthesis?"</div>
+              <div class="partner-prompt b">"Plants need ______ for photosynthesis."</div>
+            </div>
+
+            <div class="script">
+              <span class="script-icon">&#x1F5E3;</span>
+              Now let's extend our sentences. Can you tell me WHY plants need sunlight? Use "because" in your answer.
+            </div>
+
+            <div class="circulate">
+              <span class="circulate-icon">&#x1F463;</span>
+              Listen for complete sentences. Encourage learners to use "because" when explaining.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Science Investigation -->
+      <div class="col">
+        <div class="section">
+          <div class="section-header science">
+            <div class="section-num science">2</div>
+            <div class="section-title science">Science Investigation</div>
+            <div class="time-badge science">20 min</div>
+          </div>
+
+          <div class="content">Next, we are going to investigate how photosynthesis works.<br><br>
+          <strong>Plants use sunlight to turn water and carbon dioxide into glucose.</strong></div>
+
+          <div class="subsection">
+            <div class="sub-header">
+              <span class="sub-num science">2.1</span>
+              <span class="sub-title">What Plants Need</span>
+              <span class="sub-time">2 min</span>
+            </div>
+            <div class="script">
+              <span class="script-icon">&#x1F5E3;</span>
+              Tell me one thing plants need for photosynthesis.
+            </div>
+
+            <div class="words-box">
+              <div class="words-header">Things to listen out for...</div>
+              <div class="word-chips">
+                <span class="word-chip">sunlight</span>
+                <span class="word-chip">water</span>
+                <span class="word-chip">carbon dioxide</span>
+                <span class="word-chip">chlorophyll</span>
+                <span class="word-chip">leaves</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="subsection">
+            <div class="sub-header">
+              <span class="sub-num science">2.2</span>
+              <span class="sub-title">The Photosynthesis Equation</span>
+              <span class="sub-time">4 min</span>
+            </div>
+
+            <div class="equation-box">
+              <div class="equation-title">The Photosynthesis Equation</div>
+              <div class="equation-main">Sunlight + Water + CO&#x2082; &#x2192; Glucose + O&#x2082;</div>
+              <div class="equation-icons">&#x2600; + &#x1F4A7; + &#x1F32C; &#x2192; &#x1F36C; + &#x1F4A8;</div>
+            </div>
+            <div class="content" style="font-size: 8pt;"><em>Let learners discover - don't explain!</em></div>
+          </div>
+
+          <div class="subsection">
+            <div class="sub-header">
+              <span class="sub-num science">2.3</span>
+              <span class="sub-title">Teach the Concept</span>
+              <span class="sub-time">10 min</span>
+            </div>
+
+            <!-- BOARD BOX - CHALKBOARD STYLE -->
+            <div class="board-box">
+              <div class="board-header">
+                <span class="board-icon">&#x1F4DD;</span>
+                <span class="board-title">Write on the board</span>
+              </div>
+              <div class="board-content">
+                <strong>Photosynthesis</strong> = Making food<br>
+                Photo (light) + Synthesis (making)
+              </div>
+            </div>
+
+            <div class="script" style="font-size: 8.5pt;">
+              <span class="script-icon">&#x1F5E3;</span>
+              <strong>Chlorophyll</strong> captures sunlight in <strong>chloroplasts</strong>. My turn, 'chloroplasts', your turn...
+            </div>
+
+            <div class="circulate">
+              <span class="circulate-icon">&#x1F463;</span>
+              Move around the classroom. Support learners who need it.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-footer">
+    <div class="footer-left">
+      <img src="file:///Users/haroonyasin/Documents/Projects/Rumi 23 Jan 2026/06_Logs & Misc/Marketing/Rumi Transparent.png" class="rumi-logo" alt="Rumi">
+      <span class="watermark-text">Generated via www.hellorumi.ai</span>
+    </div>
+    <div class="footer-center">
+      <span class="page-num">2</span>
+    </div>
+    <div class="footer-right">
+      <span>Week 1 | Day 1</span>
+    </div>
+  </div>
+</div>
+
+<!-- PAGE 3: DAY 1 - READING -->
+<div class="page">
+  <div class="header-bar">
+    <div class="header-title">Week 1 | Day 1</div>
+    <div class="day-indicators">
+      <div class="day-circle current">1</div>
+      <div class="day-circle">2</div>
+      <div class="day-circle">3</div>
+      <div class="day-circle">4</div>
+      <div class="day-circle">5</div>
+      <div class="day-circle">6</div>
+      <div class="day-circle">7</div>
+      <div class="day-circle">8</div>
+    </div>
+  </div>
+
+  <div class="page-content">
+    <div class="two-col">
+      <!-- Left Column: Reading -->
+      <div class="col">
+        <div class="section">
+          <div class="section-header reading">
+            <div class="section-num reading">3</div>
+            <div class="section-title reading">Reading</div>
+            <div class="time-badge reading">15 min</div>
+          </div>
+
+          <div class="content">For our reading today, we are going to learn two new key vocabulary words and read a short scientific text.</div>
+
+          <div class="subsection">
+            <div class="sub-header">
+              <span class="sub-num reading">3.1</span>
+              <span class="sub-title">Teach Key Vocabulary</span>
+              <span class="sub-time">4 min</span>
+            </div>
+            <div class="script">
+              <span class="script-icon">&#x1F5E3;</span>
+              Turn to page 43 in your workbook. We are going to read some key vocabulary and learn what they mean.
+            </div>
+
+            <div class="vocab-box">
+              <div class="vocab-header">New Key Vocabulary</div>
+              <div class="vocab-item">
+                <span class="vocab-word" style="color: var(--reading);">absorb</span>
+                <div class="vocab-def">To take in or soak up. For example, 'Roots absorb water from the soil.'</div>
+              </div>
+              <div class="vocab-item">
+                <span class="vocab-word" style="color: var(--reading);">release</span>
+                <div class="vocab-def">To let out or set free. For example, 'Plants release oxygen into the air.'</div>
+              </div>
+            </div>
+
+            <!-- BOARD BOX -->
+            <div class="board-box">
+              <div class="board-header">
+                <span class="board-icon">&#x1F4DD;</span>
+                <span class="board-title">Write two examples on the board</span>
+              </div>
+              <div class="board-content">
+                Sponges <strong>absorb</strong> water.<br>
+                Balloons <strong>release</strong> air when popped.
+              </div>
+            </div>
+          </div>
+
+          <div class="subsection">
+            <div class="sub-header">
+              <span class="sub-num reading">3.2</span>
+              <span class="sub-title">Structured Reading</span>
+              <span class="sub-time">8 min</span>
+            </div>
+            <div class="script">
+              <span class="script-icon">&#x1F5E3;</span>
+              Turn to page 43 in your workbook. Look at the picture, what can you see?
+            </div>
+
+            <div class="key-words">
+              <div class="key-words-header">Read the Key Words</div>
+              <div class="key-words-list">
+                <span class="key-word">absorb</span>
+                <span class="key-word">release</span>
+                <span class="key-word">energy</span>
+              </div>
+            </div>
+
+            <div class="script">
+              <span class="script-icon">&#x1F5E3;</span>
+              Now we're ready for a class read along! Put your finger under the first word. I will read the first line. Follow along with your finger.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Story and Questions -->
+      <div class="col">
+        <div class="story-box">
+          <div class="story-title">The Amazing Leaf Factory</div>
+          <div class="story-text">
+            A leaf is like a tiny factory.<br><br>
+            It absorbs sunlight from above.<br><br>
+            The roots absorb water from the soil.<br><br>
+            The leaf takes in carbon dioxide from the air.<br><br>
+            Inside the leaf, chlorophyll mixes everything together.<br><br>
+            The leaf makes glucose for energy.<br><br>
+            It releases oxygen into the air.<br><br>
+            We breathe the oxygen that plants release!
+          </div>
+        </div>
+
+        <div class="circulate">
+          <span class="circulate-icon">&#x1F463;</span>
+          Circulate to listen to learners reading. Check they are reading scientific words correctly.
+        </div>
+
+        <div class="question-box">
+          <div class="question-header">
+            <span class="question-num">1</span>
+            <span>Question 1</span>
+          </div>
+          <div class="question-text">What does a leaf absorb from above?</div>
+          <div class="script" style="font-size: 8.5pt; padding: 6px 10px;">
+            <span class="script-icon">&#x1F5E3;</span>
+            Turn to your partner and whisper the answer!
+          </div>
+          <div class="answer-box">
+            <span class="answer-label">Answer: </span>Sunlight
+          </div>
+        </div>
+
+        <div class="question-box">
+          <div class="question-header">
+            <span class="question-num">2</span>
+            <span>Question 2</span>
+          </div>
+          <div class="question-text">What do plants release into the air?</div>
+          <div class="answer-box">
+            <span class="answer-label">Answer: </span>Oxygen
+          </div>
+        </div>
+
+        <div class="question-box">
+          <div class="question-header">
+            <span class="question-num">3</span>
+            <span>Question 3</span>
+          </div>
+          <div class="question-text">Why is the leaf called a "tiny factory"?</div>
+          <div class="answer-box">
+            <span class="answer-label">Answer: </span>Because it makes glucose (food) for the plant.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-footer">
+    <div class="footer-left">
+      <img src="file:///Users/haroonyasin/Documents/Projects/Rumi 23 Jan 2026/06_Logs & Misc/Marketing/Rumi Transparent.png" class="rumi-logo" alt="Rumi">
+      <span class="watermark-text">Generated via www.hellorumi.ai</span>
+    </div>
+    <div class="footer-center">
+      <span class="page-num">3</span>
+    </div>
+    <div class="footer-right">
+      <span>Week 1 | Day 1</span>
+    </div>
+  </div>
+</div>
+
+<!-- PAGE 4: DAY 1 - WRITING + RECAP -->
+<div class="page">
+  <div class="header-bar">
+    <div class="header-title">Week 1 | Day 1</div>
+    <div class="day-indicators">
+      <div class="day-circle current">1</div>
+      <div class="day-circle">2</div>
+      <div class="day-circle">3</div>
+      <div class="day-circle">4</div>
+      <div class="day-circle">5</div>
+      <div class="day-circle">6</div>
+      <div class="day-circle">7</div>
+      <div class="day-circle">8</div>
+    </div>
+  </div>
+
+  <div class="page-content">
+    <div class="two-col">
+      <!-- Left Column: Writing -->
+      <div class="col">
+        <div class="section">
+          <div class="section-header writing">
+            <div class="section-num writing">4</div>
+            <div class="section-title writing">Writing</div>
+            <div class="time-badge writing">15 min</div>
+          </div>
+
+          <div class="subsection">
+            <div class="sub-header">
+              <span class="sub-num writing">4.1</span>
+              <span class="sub-title">Teach: Diagram Labels</span>
+              <span class="sub-time">7 min</span>
+            </div>
+            <div class="script">
+              <span class="script-icon">&#x1F5E3;</span>
+              I am going to draw a plant on the board with three labels. One correct, and two incorrect.
+            </div>
+
+            <div class="model-box">
+              <div class="model-header">Model Example</div>
+              <div class="model-visual">
+                <div style="font-size: 28pt;">&#x1F33F;</div>
+                <div style="font-size: 8pt; color: var(--text-secondary);">The green part of the plant</div>
+              </div>
+              <div class="model-options">
+                <span class="model-opt wrong">root</span>
+                <span class="model-opt correct">leaf</span>
+                <span class="model-opt wrong">flower</span>
+              </div>
+            </div>
+
+            <div class="script" style="font-size: 8.5pt;">
+              <span class="script-icon">&#x1F5E3;</span>
+              Let's think about what each label means. A 'root' is underground - is the green part underground? <strong>No!</strong>
+            </div>
+          </div>
+
+          <div class="subsection">
+            <div class="sub-header">
+              <span class="sub-num writing">4.2</span>
+              <span class="sub-title">Shared Writing Practice</span>
+              <span class="sub-time">3 min</span>
+            </div>
+
+            <div class="model-box">
+              <div class="model-header">Whole Class Example</div>
+              <div class="model-visual">
+                <div style="font-size: 28pt;">&#x1F331;</div>
+                <div style="font-size: 8pt; color: var(--text-secondary);">The part underground that absorbs water</div>
+              </div>
+              <div class="model-options">
+                <span class="model-opt wrong">stem</span>
+                <span class="model-opt wrong">leaf</span>
+                <span class="model-opt correct">root</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="subsection">
+            <div class="sub-header">
+              <span class="sub-num writing">4.3</span>
+              <span class="sub-title">Independent Writing</span>
+              <span class="sub-time">5 min</span>
+            </div>
+            <div class="script">
+              <span class="script-icon">&#x1F5E3;</span>
+              Continue the activity in your workbooks. There are six more plant parts to label.
+            </div>
+
+            <div class="circulate">
+              <span class="circulate-icon">&#x1F463;</span>
+              Move around the classroom. Check learners are on task. Help those who are struggling.
+            </div>
+
+            <div class="words-box">
+              <div class="words-header">Label Bank (for struggling learners)</div>
+              <div class="word-chips">
+                <span class="word-chip">leaf</span>
+                <span class="word-chip">stem</span>
+                <span class="word-chip">root</span>
+                <span class="word-chip">flower</span>
+                <span class="word-chip">chloroplast</span>
+                <span class="word-chip">petal</span>
+              </div>
+            </div>
+
+            <div class="script">
+              <span class="script-icon">&#x1F5E3;</span>
+              Pencils down! Let's review your answers together. Who can tell me what they labelled for the part that absorbs water?
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Recap + Notes -->
+      <div class="col">
+        <div class="recap">
+          <div class="recap-dark-header">
+            <span class="recap-dark-header-icon">&#x1F4DD;</span>
+            <span class="recap-dark-header-text">Lesson Recap</span>
+            <div class="time-badge">2 min</div>
+          </div>
+          <div class="recap-body">
+            <div class="recap-subtitle">Let's review what we've learnt today...</div>
+            <div class="recap-grid">
+              <div class="recap-label oral">Oral</div>
+              <div class="recap-q">Mention one new word you learnt today about photosynthesis.</div>
+              <div class="recap-label science">Science</div>
+              <div class="recap-q">What three things do plants need for photosynthesis?</div>
+              <div class="recap-label reading">Reading</div>
+              <div class="recap-q">We read a text. What does a leaf release? Why is that important?</div>
+              <div class="recap-label writing">Writing</div>
+              <div class="recap-q">Point to the part of a plant that absorbs water. What is it called?</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="end-lesson">
+          <span>&#x2714;</span> End of lesson
+        </div>
+
+        <div class="teacher-notes">
+          <h4>&#x1F4DD; Teacher Notes</h4>
+          <strong>Differentiation:</strong>
+          <ul>
+            <li>Struggling learners: Provide word banks</li>
+            <li>Advanced learners: Write sentences explaining labels</li>
+          </ul>
+          <strong>Common Misconceptions:</strong>
+          <ul>
+            <li>Plants MAKE food (they don't eat like animals)</li>
+            <li>Oxygen is RELEASED (not needed by plants)</li>
+          </ul>
+        </div>
+
+        <div class="extension">
+          <h4>&#x2B50; Extension Activity</h4>
+          <strong>Take-Home Challenge:</strong> Find a plant at home, identify its parts (leaves, stem, roots), draw and label it in your notebook.
+        </div>
+
+        <div class="footnote">
+          <sup>*</sup>Note: Photosynthesis occurs primarily in the leaves, but the entire plant system works together. Roots absorb water, stems transport nutrients, and leaves produce food through photosynthesis.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="page-footer">
+    <div class="footer-left">
+      <img src="file:///Users/haroonyasin/Documents/Projects/Rumi 23 Jan 2026/06_Logs & Misc/Marketing/Rumi Transparent.png" class="rumi-logo" alt="Rumi">
+      <span class="watermark-text">Generated via www.hellorumi.ai</span>
+    </div>
+    <div class="footer-center">
+      <span class="page-num">4</span>
+    </div>
+    <div class="footer-right">
+      <span>Week 1 | Day 1</span>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
